@@ -1,3 +1,7 @@
+> **⚠️ ARCHIVED** — This repository has been consolidated into [metasystem-master](https://github.com/organvm-ii-poiesis/metasystem-master). All active development has moved there. This repository is preserved for historical reference only.
+
+---
+
 [![ORGAN-II: Poiesis](https://img.shields.io/badge/ORGAN--II-Poiesis-6a1b9a?style=flat-square)](https://github.com/organvm-ii-poiesis)
 [![Documentation](https://img.shields.io/badge/type-documentation--hub-blue?style=flat-square)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
